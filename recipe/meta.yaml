@@ -1,18 +1,18 @@
-{% set version = "1.2-9" %}
+{% set version = "1.3-1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-brobdingnag
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/Brobdingnag_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/Brobdingnag/Brobdingnag_{{ version }}.tar.gz
-  sha256: f9012d250bc2a0f47815d6a7c06df2d4ddf3d8bab2d3b75e8cdefd964d20e91e
+  sha256: fa29b44f58863a753e3d16d40e33c17be870ea3685d96b4196ec6f0117bd4e95
 
 build:
-  number: 4
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
